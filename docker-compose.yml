@@ -1,0 +1,9 @@
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: fehlerfalle
+      POSTGRES_USER: fehlerfalle
+      POSTGRES_PASSWORD: lokal-nur-dev
+    ports:
+      - "5433:5432"
